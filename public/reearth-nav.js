@@ -1,7 +1,7 @@
 // <reearth-nav current="terrain"> — the navigation bar shared by the
 // Re:Earth open-data sites. An identical copy of this file lives in
-// reearth-terrain, reearth-buildings and reearth-papers; change all
-// three together.
+// reearth-terrain, reearth-buildings, reearth-papers and reearth-whereabouts;
+// change all four together.
 //
 // The bar is fixed to the top of the viewport and overlays the page.
 // It has no background of its own until the page scrolls, so on a map
@@ -15,7 +15,7 @@
 // shows only the Re:Earth icon, without the logotype, to fit.
 //
 // Attributes:
-//   current  terrain | buildings | papers — marks this site's link
+//   current  terrain | buildings | papers | whereabouts — marks this site's link
 //   tone     dark (default) | light — white text (dark glass once
 //            scrolled), or black text (light glass once scrolled)
 //   solid    show the background from the start, not only once the
@@ -39,6 +39,7 @@
     ["terrain", "Terrain", "https://terrain.reearth.land/"],
     ["buildings", "Buildings", "https://buildings.reearth.land/"],
     ["papers", "Papers", "https://papers.reearth.land/"],
+    ["whereabouts", "Whereabouts", "https://whereabouts.reearth.land/"],
   ];
   // Re:Earth logo, filled with currentColor. The icon sits at the left
   // of the wordmark, so cropping the viewBox to 270 wide leaves just it.
