@@ -49,7 +49,7 @@ jobs:
         uses: step-security/harden-runner@v2.21.1
         with:
           egress-policy: audit
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 2 # the previous commit's epochs, to diff against
 
@@ -95,7 +95,7 @@ jobs:
         uses: step-security/harden-runner@v2.21.1
         with:
           egress-policy: audit
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 2
 
